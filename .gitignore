@@ -1,0 +1,13 @@
+# Dataset (descargarlo de Kaggle: https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset)
+data/spotify_tracks.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Word/Office temporales
+~$*
+
+# Scripts auxiliares
+generar_guion.py
